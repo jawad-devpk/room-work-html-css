@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        /*Navbar Search bar and Three line*/
+        .navbar {
+            width: 70%;
+            height: 50px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .search {
+            border: 2px solid grey;
+            width: 28%;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            border-radius: 4px;
+        }
+
+        .search input {
+            width: 85%;
+            font-size: 16px;
+            padding: 0px 4px;
+            border: none;
+        }
+
+        .search img {
+            width: 45px;
+            height: 10px;
+        }
+
+        .navbar img {
+            width: 18px;
+            height: 18px;
+        }
+
+        /*home-section*/
+        .home-section {
+            width: 70%;
+            height: 400px;
+            margin: 10px auto;
+            display: flex;
+        }
+
+        .left-text {
+            width: 50%;
+            height: 400px;
+            display: flex;
+            align-content: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .left-text h1 {
+            color: rgb(252, 214, 0);
+        }
+
+        .left-text h2 {
+            color: grey;
+            margin: 6px;
+        }
+
+        .left-text p {
+            font-size: 20px;
+            margin: 4px;
+        }
+
+        .left-text .btn {
+            width: 105px;
+            height: 34px;
+            margin-top: 22px;
+            font-size: 17px;
+            padding: 3px 3px;
+        }
+
+        .right-image {
+            width: 50%;
+            height: 400px;
+        }
+
+        .for-img {
+            width: 100%;
+            height: 300px;
+        }
+
+        .for-img img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .right-image .small-pic {
+            width: 200px;
+            height: 204px;
+            position: absolute;
+            right: 236px;
+            margin-top: 167px;
+            z-index: 1;
+        }
+
+        /*ful-one-card*/
+        .ful-one-card {
+            width: 100%;
+            height: 200px;
+            background-color: rgb(252, 214, 0);
+        }
+
+        .four-card {
+            width: 70%;
+            height: 180px;
+            margin: auto;
+            display: flex;
+            gap: 10px;
+        }
+
+        .card-1 {
+            background-color: white;
+            width: 25%;
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .card-1 h2 {
+            color: orangered;
+        }
+
+        .forr-img {
+            width: 30%;
+            height: 50px;
+            border: 2px solid black;
+            border-radius: 25px;
+            margin: 6px;
+            background-color: yellow;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .forr-img img {
+            width: 30px;
+            height: 30px;
+        }
+
+        /*Full card two*/
+        .full-card-two {
+            background-color: grey;
+            width: 100%;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .full-card-two p {
+            width: 40%;
+            margin: 6px;
+            font-size: 17px;
+        }
+
+        .full-card-two button {
+            width: 90px;
+            height: 31px;
+            font-size: 18px;
+            background-color: rgb(252, 214, 0);
+            border: none;
+        }
+
+        /*full-card-three*/
+        .full-card-three {
+            width: 100%;
+            height: 400px;
+            border: 2px solid black;
+            background-image: url(./eight_template\ img/3cardimg.jpeg);
+            background-position: 100%;
+        }
+
+        .boxI {
+            width: 17%;
+            height: 230px;
+            background-color: yellow;
+            margin-top: 72px;
+            margin-left: 122px;
+
+        }
+
+        .boxI h1 {
+            padding: 0px 10px;
+            font-family: "Ubuntu", sans-serif;
+            font-size: 30px;
+            line-height: 45px;
+        }
+
+        .boxI p {
+            padding: 18px 15px;
+        }
+
+        /*full-card-four*/
+        .full-card-four {
+            width: 100%;
+            height: 450px;
+            background-image: url(./eight_template\ img/4bg.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .four-child {
+            width: 70%;
+            height: 400px;
+            margin: auto;
+        }
+
+        .top-text {
+            width: 60%;
+            height: 100px;
+            margin-top: 12px;
+        }
+
+        /*bottom boxs*/
+        .three-cardd {
+            display: flex;
+        }
+
+        .box_1 {
+            width: 30%;
+            height: 280px;
+            background-color: grey;
+            box-shadow: 20px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: 0px 6px;
+            box-shadow: 8px 8px 10px;
+        }
+
+        .for_box-img {
+            width: 180px;
+            height: 120px;
+            border: 2px solid green;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .box_1 img {
+            width: 215px;
+            height: 121px;
+        }
+
+        .box_1 h2 {
+            margin-top: 6px;
+            color: yellow
+        }
+
+
+        /*full-card-five*/
+        .full-card-five {
+            background-color: black;
+            width: 100%;
+            height: 460px;
+            color: white;
+        }
+
+        .five-child {
+            width: 70%;
+            height: 460px;
+            margin: auto;
+        }
+
+        .top-heading {
+            height: 80px;
+            width: 100%;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .text-boxs {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .text-box1 {
+            width: 32%;
+            height: 150px;
+            border: 2px solid blue;
+            margin: 4px;
+        }
+
+        .five-child #button {
+            background-color: yellow;
+            width: 121px;
+            height: 38px;
+            padding: 0px 3px;
+            font-size: 19px;
+            margin: 6px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /*full-card-six*/
+        .full-card-six {
+            width: 100%;
+            height: 350px;
+        }
+
+        .six-child {
+            width: 70%;
+            height: 350px;
+            margin: auto;
+            display: flex;
+        }
+
+        .left-boxx {
+            width: 50%;
+            height: 350px;
+            background-color: #dfd6d6;
+        }
+
+        .Box4 {
+            background-color: yellow;
+            width: 35%;
+            height: 200px;
+            position: absolute;
+            margin-left: 52px;
+            margin-top: 68px;
+        }
+        .Box5 {
+            background-color: green;
+            width: 35%;
+            height: 200px;
+            position: absolute;
+            margin-left: 90px;
+            margin-top: 36px;
+        }
+        .Box5 img{
+            width: 100%;
+            height: 100%;
+        }
+        .righ-boxs-texxt{
+            width: 70%;
+            height: 200px;
+            margin-left: 100px;
+        }
+        .right-boxx{
+            width: 50%;
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /*full-card-seven*/
+        .full-card-seven{
+            width: 100%;
+            height: 400px;
+            background-color: black ;
+        }
+        .seven-child{
+            width: 70%;
+            height: 350px;
+            border: 2px solid black;
+            margin: auto;
+        }
+        .bottom-card-one{
+            width: 200px;
+            height: 250px;
+            background-color: orange;
+            color: white;
+             position: absolute;
+            z-index: 1 ;
+            margin-top: 45px;
+            margin-left: 50px;
+        }
+        .bottom-card-two{
+            width: 500px;
+            height: 300px;
+            background-color: pink;
+            color: white;
+            margin-top: 20px;
+            margin-left: 180px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .bottom-card-text{
+            width: 90%;
+            height: 250px;
+            margin-left: 80px;
+            
+        }
+        .bottom-card-two h2{
+            margin-top: 10px;
+        }
+        .bottom-card-two h3 {
+            margin-top: 50px;
+        }
+        .bottom-card-two hr{
+            width: 400px;
+            background-color: black;
+            border: 2px solid black;
+        }
+        .bottom-card-two button{
+            width: 96px;
+            height: 36px;
+            font-size: 20px;
+            margin-top: 10px;
+            border-radius: 10px
+        }
+
+
+        /*menu*/
+        .menu{
+            width: 70%;
+            height: 50px;
+            margin: auto;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .menu ul{
+            display: flex;
+        }
+        .menu li{
+            list-style: none;
+        }
+        .menu li a{
+            padding: 8px;
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+        }
+
+        /*Footer*/
+        .footer{
+            background-color: grey;
+            width: 100%;
+            height: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="search">
+            <input type="text" placeholder="Search bar">
+            <img src="./eight_template img/search.PNG" alt="">
+        </div>
+        <img s src="./eight_template img/three-line.PNG" alt="Image error.....">
+    </div>
+
+    <div class="home-section">
+        <div class="left-text">
+            <h1>HOME REPAIR</h1>
+            <h2>& Renovating</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quas tenetur excepturi pariatur reprehenderit
+                rerum?</p>
+            <a>image here <span style="color: orangered;">forgote</span></a>
+            <button class="btn">learn more</button>
+        </div>
+        <div class="right-image">
+            <div class="for-img">
+                <img src="./eight_template img/home pic.jpeg" alt="">
+
+                <img class="small-pic" src="./eight_template img/home small pic.png" alt="">
+            </div>
+        </div>
+    </div>
+
+    <div class="ful-one-card">
+        <div class="four-card">
+            <div class="card-1">
+                <div class="forr-img">
+                    <img src="./eight_template img/home logo.png" alt="image error.....">
+                </div>
+                <h2>Home</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur and adipisicing elit. Ipsam, commodi?</p>
+            </div>
+            <div class="card-1">
+                <div class="forr-img">
+                    <img src="./eight_template img/logo 2.png" alt="image error.....">
+                </div>
+                <h2>Brush</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur and adipisicing elit. Ipsam, commodi?</p>
+            </div>
+            <div class="card-1">
+                <div class="forr-img">
+                    <img src="./eight_template img/home logo.png" alt="image error.....">
+                </div>
+                <h2>Home</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur and adipisicing elit. Ipsam, commodi?</p>
+            </div>
+            <div class="card-1">
+                <div class="forr-img">
+                    <img src="./eight_template img/logo 3.png" alt="image error.....">
+                </div>
+                <h2>Content</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur and adipisicing elit. Ipsam, commodi?</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="full-card-two">
+        <h1>About Us</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente neque natus quam facere provident.
+            Cupiditate quam distinctio placeat ullam molestias. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Itaque voluptatem.</p>
+        <button>More us</button>
+    </div>
+
+    <div class="full-card-three">
+        <div class="boxI">
+            <p>repair services</p>
+            <h1>HOW CAN WE HELP YOU?</h1>
+        </div>
+        <P style="color: white; margin-top: 10px; margin-left: 120px;">Click here <span
+                style="color:orangered;">Forget</span></P>
+    </div>
+
+    <div class="full-card-four">
+        <div class="four-child">
+            <div class="top-text">
+                <h1>Popular Services</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptate placeat impedit repellat nisi
+                    quod cumque porro culpa non expedita ad!</p>
+            </div>
+            <div class="bottom-boxs">
+                <div class="three-cardd">
+                    <div class="box_1">
+                        <div class="for_box-img">
+                            <img src="./eight_template img/box1.jpeg" alt="">
+                        </div>
+                        <h2>DOOR PRINTING</h2>
+                        <P>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eos enim sed nobis, ullam id
+                            exercitationem?</P>
+                    </div>
+                    <div class="box_1">
+                        <div class="for_box-img">
+                            <img src="./eight_template img/box1.jpeg" alt="">
+                        </div>
+                        <h2>DOOR PRINTING</h2>
+                        <P>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eos enim sed nobis, ullam id
+                            exercitationem?</P>
+                    </div>
+                    <div class="box_1">
+                        <div class="for_box-img">
+                            <img src="./eight_template img/box1.jpeg" alt="">
+                        </div>
+                        <h2>DOOR PRINTING</h2>
+                        <P>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eos enim sed nobis, ullam id
+                            exercitationem?</P>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <p style="margin-left: 150px; margin-top: 5px;">Click here</p>
+        <p style="margin-left: 150px; color: orangered;">Forgote</p>
+    </div>
+
+    <div class="full-card-five">
+        <div class="five-child">
+            <div class="top-heading">
+                <h2>Home Repair Services</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet, sequi.</p>
+            </div>
+            <div class="text-boxs">
+                <div class="text-box1">
+                    <h2 style="color: orange;">PRINTING</h2>
+                    <P style="margin-top: 8px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos,
+                        dolorem vero temporibus ipsam beatae fugit quo perspiciatis facere nihil?</P>
+                </div>
+                <div class="text-box1">
+                    <h2 style="color: orange;">PRINTING</h2>
+                    <P style="margin-top: 8px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos,
+                        dolorem vero temporibus ipsam beatae fugit quo perspiciatis facere nihil?</P>
+                </div>
+                <div class="text-box1">
+                    <h2 style="color: orange;">PRINTING</h2>
+                    <P style="margin-top: 8px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos,
+                        dolorem vero temporibus ipsam beatae fugit quo perspiciatis facere nihil?</P>
+                </div>
+                <div class="text-box1">
+                    <h2 style="color: orange;">PRINTING</h2>
+                    <P style="margin-top: 8px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos,
+                        dolorem vero temporibus ipsam beatae fugit quo perspiciatis facere nihil?</P>
+                </div>
+                <div class="text-box1">
+                    <h2 style="color: orange;">PRINTING</h2>
+                    <P style="margin-top: 8px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos,
+                        dolorem vero temporibus ipsam beatae fugit quo perspiciatis facere nihil?</P>
+                </div>
+                <div class="text-box1">
+                    <h2 style="color: orange;">PRINTING</h2>
+                    <P style="margin-top: 8px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quos,
+                        dolorem vero temporibus ipsam beatae fugit quo perspiciatis facere nihil?</P>
+                </div>
+            </div>
+            <button id="button">Read More</button>
+        </div>
+    </div>
+
+
+    <div class="full-card-six">
+        <div class="six-child">
+            <div class="left-boxx">
+                <div class="Box4"></div>
+                <div class="Box5">
+                    <img src="./eight_template img/image.jpeg" alt="">
+                </div>
+            </div>
+            <div class="right-boxx">
+                <div class="righ-boxs-texxt">
+
+                    <h1>ABOUT US</h1>
+                    <P>Lorem ipsum dolor, sit amet consectetur adipisicing elit.Nesciunt ducimus.</P>
+                    <h4 style="color: orangered;">Photograph</h4>
+                    <h4 style="color: orangered;">images</h4>
+                    <button style="margin-top: 10px; width: 80px; height: 30px;">About Us</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="full-card-seven">
+        <div class="seven-child">
+            <div class="bottom-card-one">
+                <h2 style="margin-top: 10px;" >Cell us</h2>
+                <p>+92302-564789-2</p>
+                <h2 style="margin-top: 10px;" >Idea</h2>
+                <p>Lorem ipsum dolor sit amet.Lorem ipsum.</p>
+                <h2 style="margin-top: 10px;" >Busniess Help </h2>
+                <p>Lorem ipsum dolor sit amet. Lorem ipsum.</p>
+            </div>
+            <div class="bottom-card-two">
+                <div class="bottom-card-text">
+                <h2>Enter Name</h2>
+                 <hr>
+                 <h2>Enter Email</h2>
+                 <hr>
+                 <h3>Enter About Your Self</h3>
+                 <hr>
+                 <button>Submit</button>
+                </div>
+                 
+            </div>
+        </div>
+
+        <div class="menu">
+            <h2>logo</h2>
+            <ul>
+                <li><a href="#">Here</a></li>
+                <li><a href="#">page1</a></li>
+                <li><a href="#">page2</a></li>
+                <li><a href="#">page3</a></li>
+                <li><a href="#">page4</a></li>
+                <li><a href="#">page5</a></li>
+                <li><a href="#">page6</a></li>
+                <li><a href="#">page7</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        <p>Created date:<span style="color: orange;">9/8/2025</span>All Right &copy; Reserved</p>
+        <h3>Make By Jawad Ahmad</h3>
+    </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #FF5722;
+
+        }
+
+         /* .full-screen{
+            width: 100%;
+            height: 600px;
+            border: 2px solid blue;
+            display: flex;
+        } */
+
+        #container {
+            width: 60%;
+            height: 400px;
+            margin: 60px 30px;
+        }
+
+        #heading {
+            color: white;
+            font-size: 50px;
+            margin-top: 50px;
+            margin-left: 120px;
+            font-family: "Mozilla Headline", sans-serif;
+        }
+
+        /* navbar */
+        #navbar {
+            background-color: black;
+            height: 60px;
+            width: 100%;
+        }
+
+        .nav {
+            height: 60px;
+            width: 90%;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: baseline;
+            justify-content: space-between;
+        }
+
+        #logo {
+            width: 20%;
+            height: 60px;
+            color: white;
+            font-family: "Mozilla Headline", sans-serif;
+            padding-top: 10px;
+        }
+
+        #navigation {
+            width: 70%;
+            height: 60px;
+        }
+
+        #navigation li {
+            display: inline-block;
+        }
+
+        #navigation li a {
+            text-decoration: none;
+            padding: 11px 11px;
+            display: block;
+            font-size: 25px;
+            color: white;
+        }
+
+        /* main-section */
+        #main-section {
+            width: 100%;
+            height: 340px;
+            background-color: white;
+            display: flex;
+        }
+
+        #left-box {
+            width: 50%;
+            height: 340px;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        #left-box h1 {
+            font-family: "Mozilla Headline", sans-serif;
+        }
+
+        #left-box .btn {
+            width: 115px;
+            height: 38px;
+            font-size: 20px;
+            background-color: black;
+            color: white;
+            margin: 13px 0px;
+            border-radius: 10px;
+            display: flex;
+            display: inline-block;
+        }
+
+        #right-box {
+            width: 50%;
+            height: 340px;
+        }
+
+        .for-img {
+            width: 250px;
+            height: 250px;
+            border: 2px solid blue;
+            margin: 35px auto;
+            border-radius: 150px;
+        }
+
+        .for-img img {
+            width: 100%;
+            height: 100%;
+            border-radius: 150px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1 id="heading">Simple Portfolio</h1>
+
+    <div class="full-screen">
+        <div id="container">
+        <div id="navbar">
+            <div class="nav">
+                <div id="logo">
+                    <h1>Ja<span style="color: #FF5722;">wad</span></h1>
+                </div>
+                <div id="navigation">
+                    <ul>
+                        <li><a href="" style="color: #FF5722; "><ins>Portfolio</ins></a></li>
+                        <li><a href="">Services</a></li>
+                        <li><a href="">Contact</a></li>
+                        <li><a href="">Project</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="main-section">
+            <div id="left-box">
+                <h1>Hi</h1>
+                <h1>I'am <span style="color: #FF5722;">Jawad</span></h1>
+                <h1>a Fronted Developer</h1>
+                <p style="font-size: 20px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam at fuga
+                    numquam laborum dolores vero eos.</p>
+
+                <div class="two-button">
+                    <button class="btn">Hire me</button>
+                    <button class="btn" style="background-color: #FF5722; border: 3px solid green;">Experience</button>
+                </div>
+            </div>
+            <div id="right-box">
+                <div class="for-img">
+                    <img src="./images/logo (2).png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+ </div>
+
+    
+    
+   
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,129 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/* navbar */
+
+.navbar{
+    background-color: white;
+}
+.nav{
+    width: 70%;
+    height: 70px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav img{
+    width: 70px;
+    height: 59px;
+}
+
+/*Hero-section*/
+
+.hero-section{
+    width: 100%;
+    height: 800px;
+    border: 2px solid red;
+    background-image: url(../Nine_Template/img/hero-section\ img.jpeg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.hero-section-child{
+    width: 70%;
+    height: 350px;
+    margin: auto;
+    display: flex;
+}
+.left-text{
+    width: 50%;
+    height: 350px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.left-text h1{
+    font-family: "Ubuntu", sans-serif;
+}
+.left-text P{
+    font-size: 20px;
+    margin-top: 20px;
+}
+.left-text button{
+    width: 120px;
+    height: 36px;
+    font-size: 17px;
+    background-color: orange;
+    border-radius: 10px;
+    border: none;
+    margin-top: 45px;
+}
+.right-img{
+    width: 50%;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right-img img{
+    width: 268px;
+    height: 230px;
+    margin-top: 115px;
+    margin-left: 14px;
+}
+
+/* mid-section */
+.mid-section{
+    /* border: 2px solid black; */
+    width: 70%;
+    height: 300px;
+    margin: auto;
+    margin-top: -8px;
+}
+.mid-four-box{
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 250px;
+    display: flex;
+}
+.box-1{
+    width: 25%;
+    height: 250px;
+    border-radius: 10px;
+    color: white;
+    margin: 0px 5px;
+}
+.box-1 h2{
+    padding-top: 30px;
+    padding-left: 28px;
+}
+.box-1 p{
+    padding-top: 15px;
+    padding-left: 28px;
+}
+.mid-button{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+} 
+.mid-button button{
+    width: 123px;
+    height: 33px;
+    border-radius: 10px;
+    border: 2px solid grey;
+    margin-top: 10px;
+    font-size: 17px; 
+}
+
+/* mid-section-two */
+.mid-section-two{
+    width: 100%;
+    height: 300px;
+    border: 2px solid green;
+    background-image: url(../Nine_Template/img/mid-section-two.jpeg);
+    background-size: cover;
+}

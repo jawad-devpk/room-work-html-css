@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            background-color: black;
+            color: white;
+        }
+        #box{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 150px;
+            width: 150px;
+            background-color: red;
+            transition-property: background-color;
+            transition-duration: 1s;
+            transition-timing-function: ease-out;
+            transition-delay: 2s;
+
+            transition: all ease-in 2s;
+        }
+        #box:hover{
+            background-color: green;
+            height: 300px;
+            width: 300px;
+            border-radius: 50px;
+            font-size: 30px;
+
+        }
+
+
+
+    </style>
+
+</head>
+<body>
+    <h3>This is CSS Transition</h3>
+    <div class="container">
+        <div id="box">
+            this is content
+        </div>
+    </div>
+    
+</body>
+</html>

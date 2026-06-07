@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .container{
+            height: 300px;
+            width: 100%;
+            border: 2px solid black;
+            display: flex;
+
+            /* flext properties for container (default row) */
+            flex-direction: row;
+            /* flex-direction: column;
+            flex-direction: row-reverse;
+            flex-direction: column-reverse; */
+
+            /* flex-wrap: wrap; */
+            /* flex-wrap: wrap-reverse; */
+
+            /* flex-flow: row-reverse wrap; */
+
+            /* justify-content: center;
+            justify-content: space-between;
+            justify-content: space-evenly;
+            justify-content: space-around; */
+
+            align-items: center;
+            align-items: flex-end;
+            align-items: flex-start;
+            align-items: stretch;
+
+        }
+        .item{
+            background-color: tomato;
+            border: 2px solid blue;
+            margin: 6px;
+            padding: 4px;
+            height: 100px;
+            width: 100px;
+        }
+        #item-1{
+            /* order: 15; */
+            flex-grow: 2;
+            flex-shrink: 2;
+
+        }
+        #item-2{
+            /* flex-grow: 3;
+            flex-shrink: 5; */
+        }
+        #item-3{
+            /* order: 20; */
+            /* flex-basis: 100px; */
+            align-self: center;
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h1>Flex Box  In CSS</h1>
+    <div class="container">
+        <div class="item" id="item-1">First</div>
+        <div class="item" id="item-2">Second</div>
+        <div class="item" id="item-3">Third</div>
+        <!-- <div class="item" id="item-4">Fourth</div>
+        <div class="item" id="item-5">Fiveth</div>
+        <div class="item" id="item-6">Sixth</div>
+    </div> -->
+
+</body>
+</html>

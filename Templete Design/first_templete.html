@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0px;
+            margin: 0px;
+        }
+
+        body {
+            background-color: rgb(88, 121, 163);
+            font-family: "Ubuntu", sans-serif;
+        }
+
+        /* .navbar{
+            border: 2px solid yellow;
+        } */
+        .left {
+            /* border: 2px solid red; */
+            display: inline;
+            position: absolute;
+            left: 160px;
+            top: 19px;
+            font-size: 20px;
+        }
+
+        .left p {
+            color: white;
+        }
+
+        .mid {
+            /* border: 2px solid green; */
+            display: flex;
+            width: 35%;
+            margin: 20px auto;
+        }
+
+        .nav li {
+            display: inline;
+        }
+
+        .nav li a {
+            text-decoration: none;
+            padding: 6px 6px;
+            color: white;
+        }
+
+        .nav li a:hover {
+            background-color: yellowgreen;
+            border-radius: 8px;
+        }
+
+        .right {
+            /* border: 2px solid black; */
+            display: inline;
+            position: absolute;
+            right: 200px;
+            top: 12px;
+        }
+
+        .btn {
+            padding: 4px 4px;
+            margin: 4px;
+            border-radius: 6px;
+            background-color: rgb(88, 121, 163);
+            color: white;
+            border: 2px solid white;
+            cursor: pointer;
+
+        }
+
+        .two-box {
+            /* border: 2px solid red; */
+            width: 70%;
+            height: 400px;
+            display: block;
+            margin: 150px auto;
+            display: flex;
+            /* font-family: "Ubuntu", sans-serif; */
+        }
+
+        .left-box {
+            /* border: 2px solid black; */
+            width: 50%;
+            color: white;
+            align-content: center;
+        }
+
+        .left-box h6 {
+            font-size: 25px;
+            margin-bottom: 6px;
+            font-family: "Ubuntu", sans-serif;
+        }
+
+        .left-box p {
+            font-size: 18spx;
+            margin-bottom: 6px;
+        }
+
+        .left-box .btn {
+            background-color: green;
+            padding: 7px;
+            border-radius: 20px;
+            border: none;
+        }
+
+        .right-box {
+            /* border: 2px solid green; */
+            width: 40%;
+            height: 313px;
+            background-color: white;
+            margin: 40px;
+        }
+
+        .right-box h4 {
+            text-align: center;
+            font-size: 23px;
+            margin: 22px;
+        }
+
+        .form-group input {
+            width: 70%;
+            display: flex;
+            margin: 10px auto;
+            padding: 7px 10px;
+            background-color: #dddddd;
+            border: none;
+            border-radius: 6px;
+        }
+
+        .form select {
+            width: 70%;
+            display: flex;
+            margin: 10px auto;
+            padding: 7px 10px;
+            background-color: #dddddd;
+            border: none;
+            border-radius: 6px;
+        }
+
+        .form .btn {
+            width: 70%;
+            background-color: #3c3cff;
+            /* display: flex; */
+            margin: 10px auto;
+            padding: 9px 10px;
+            display: block;
+            text-align: center;
+            font-size: 16px;
+            border-radius: 25px;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="left">
+            <p>Landing</p>
+        </div>
+
+        <div class="mid">
+            <div class="nav">
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Feature</a></li>
+                    <li><a href="">Reviews</a></li>
+                    <li><a href="">Pricing</a></li>
+                    <li><a href="">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="right">
+            <button class="btn">Get Started</button>
+        </div>
+    </div>
+
+    <div class="two-box">
+        <div class="left-box">
+            <h6>Fly makes you <br> faster</h6>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Porro veritatis laboriosam minus sequi aperiam?
+            </p>
+            <button class="btn">SEE PRISING</button>
+        </div>
+        <div class="right-box">
+            <h4>Sign Up For Free</h4>
+
+            <div class="form">
+                <div class="form-group">
+                    <input type="text" placeholder="Full name">
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Email">
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Phone">
+                </div>
+                <select name="" id="">
+                    <option value="">Select Country (Type)</option>
+                    <option value="">Pakistan</option>
+                    <option value="">Indea</option>
+                    <option value="">Iran</option>
+                    <option value="">China</option>
+                </select>
+                <button class="btn">Register</button>
+            </div>
+        </div>
+
+    </div>
+
+
+
+</body>
+
+</html>

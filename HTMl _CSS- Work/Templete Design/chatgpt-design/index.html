@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canvas Animation</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: black;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    /* Navbar */
+    nav {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      
+      background: rgba(0, 0, 0, 0.6);
+      display: flex;
+      justify-content: end;
+      align-items: center;
+      padding: 15px 50px;
+      z-index: 10;
+    }
+
+    /* Logo */
+    /* .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: white;
+      letter-spacing: 1px;
+      position: absolute;
+      top: 0;
+      left: 10px;
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      padding: 15px 15px;
+    } */
+
+    /* Navbar Links */
+    .nav-links {
+      display: flex;
+      gap: 40px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #00ff99;
+    }
+
+    /* Main Text */
+    .text {
+      position: absolute;
+      top: 35%;
+      width: 100%;
+      text-align: center;
+      z-index: 5;
+    }
+
+    .text p {
+      font-size: 22px;
+      margin: 0;
+    }
+
+    .text h1 {
+      font-size: 85px;
+      font-weight: 900;
+      color: black;
+      -webkit-text-stroke: 1px white ;
+      margin: 10px 0;
+    }
+
+    .text h2 {
+      font-size: 35px;
+      color:  white;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <!-- <div class="logo">⚡ Jawad</div> -->
+    
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Skills</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Canvas background -->
+  <canvas id="canvas"></canvas>
+
+  <!-- Center Text -->
+  <div class="text">
+    <p>Hello World! I am</p>
+    <h1>Jawad Ahmad</h1>
+    <h2>Front-End Developer</h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

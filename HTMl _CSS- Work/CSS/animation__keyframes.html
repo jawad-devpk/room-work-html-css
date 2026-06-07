@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .container{
+            background-color: yellowgreen;
+        }
+        .box{
+            background-color: green;
+            width: 200px;
+            height: 150px;
+            /* animation-name: jawad1; */
+            animation-name: jawad2;
+            animation-duration: 7s;
+            position: relative;
+            /* animation-iteration-count: infinite; */
+            /* animation-fill-mode: forwards; */
+            /* animation-fill-mode: alternate; */
+            /* animation-timing-function: ease-in; */
+            /* animation-timing-function: ease-in-out; */
+            /* animation-delay: 3s; */
+            /* animation-direction: reverse; */
+        }
+        @keyframes jawad1{
+            from{
+                width: 200px;
+            }
+            To{
+                width: 700px;
+            }
+        }
+
+        @keyframes jawad2{
+            0%{
+                top: 0px;
+                left: 0px;
+            }
+            25%{
+                top: 300px;
+                left: 0px;
+            }
+            75%{
+                top: 300px;
+                left: 300px;
+            }
+            100%{
+                top: 0px;
+                left: 300px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+        <div class="box">
+            This is box
+        </div>
+    </div>
+    
+</body>
+</html>
